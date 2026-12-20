@@ -24,7 +24,7 @@ One static SVG per board service. Filename = `Service.id` from `data/services.ts
 | `huggingface.svg` | Hugging Face | `#FFD21E` | Simple Icons `huggingface` |
 | `replicate.svg` | Replicate | `#94A3B8` | Simple Icons `replicate` path; slate so official black reads on dark |
 | `runway.svg` | Runway | `#FFFFFF` | LobeHub `runway` symbol ([runway.com/brand-guidelines](https://runway.com/brand-guidelines)); white on dark |
-| `ideogram.svg` | Ideogram | `#E11D8F` | LobeHub `ideogram` (not in Simple Icons) |
+| `ideogram.svg` | Ideogram | `#FFF9F4` | Official white symbol from [Ideogram brand assets](https://ideogram.ai/branding/) |
 | `stability.svg` | Stability AI | `#7C3AED` | LobeHub `stability` (not in Simple Icons) |
 | `fal.svg` | fal | `#22C55E` | LobeHub `fal` (not in Simple Icons) |
 | `elevenlabs.svg` | ElevenLabs | `#FFFFFF` | Simple Icons `elevenlabs`; white so official black reads on dark |

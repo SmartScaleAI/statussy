@@ -61,6 +61,7 @@ export const LIGHT_LOGO_IDS: ReadonlySet<string> = new Set([
   "guru",
   "human",
   "hypertune",
+  "ideogram",
   "incident-io",
   "infisical",
   "iterable",
